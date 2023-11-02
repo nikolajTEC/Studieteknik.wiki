@@ -10,4 +10,6 @@
 * [Lists](https://github.com/nikolajTEC/Studieteknik/blob/main/lists.PNG)
 * [Paragraphs/soft breaks](https://github.com/nikolajTEC/Studieteknik/blob/main/soft%20breaks.PNG)
 
+[My board](https://github.com/users/nikolajTEC/projects/1/views/1)
+
 
