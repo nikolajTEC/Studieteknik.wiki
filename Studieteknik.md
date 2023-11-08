@@ -12,4 +12,14 @@
 
 [My board](https://github.com/users/nikolajTEC/projects/1/views/1)
 
+## Modelvalg
 
+* Øvelse 1
+    * Vandfaldsmodellen, da der ikke er stort behov for at inddrage andre i processen, og det giver udvikleren mere frihed
+    * Agile, da der er mange komponenter der skal udvikles, mange problemer som kan opstå, og det er vigtigt at kunne vise hvor langt man er løbende.
+    * Agile, det vil være vigtigt at koordinere, samt løbende have noget man kan vise, så man kan få feedback på om det nye man har udviklet, kan bruges efter hensigten.
+
+* Øvelse 2
+    * Lean agile går ud på at man prøver at minimere alt unødvendigt arbejde / alt arbejde der ikke skaber værdi, ved at følge de 5 hovedpunkter: Identificer værdi, Kortlæg værdistrømmen, Skab flow, Etabler et pull-system, Stræb efter perfektion
+    * agile crystal sætter større fokus på, at der skal være mulighed for løbende at lave tilpasninger/ændringer, den følger 5 hovedpunker: Krystaller, Principper over regler, Kommunikation, Tilpasningsdygtighed, Refleksion og forbedring
+    * andre populærer agile modeller kunne være Scrum, Kanban, Feature-Driven Development (FDD).
