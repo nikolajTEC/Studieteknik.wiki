@@ -23,3 +23,8 @@
     * Lean agile går ud på at man prøver at minimere alt unødvendigt arbejde / alt arbejde der ikke skaber værdi, ved at følge de 5 hovedpunkter: Identificer værdi, Kortlæg værdistrømmen, Skab flow, Etabler et pull-system, Stræb efter perfektion
     * agile crystal sætter større fokus på, at der skal være mulighed for løbende at lave tilpasninger/ændringer, den følger 5 hovedpunker: Krystaller, Principper over regler, Kommunikation, Tilpasningsdygtighed, Refleksion og forbedring
     * andre populærer agile modeller kunne være Scrum, Kanban, Feature-Driven Development (FDD).
+
+![image](https://github.com/nikolajTEC/Studieteknik/assets/149660999/91332c4c-3a23-44e1-85aa-c9c089704754) <br>
+![image](https://github.com/nikolajTEC/Studieteknik/assets/149660999/bd3a2966-a11f-431e-ba56-42c3cf7197c6)
+
+[Figma](https://www.figma.com/file/2lLsYJSrIl1sYGbgUVDOBc/Untitled?type=design&node-id=1-94&mode=design&t=g2Bl454kLEcZYYkh-0)
